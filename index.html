@@ -60,9 +60,14 @@ p{margin:0 0 1em}
 .small{font-size:.875rem}
 
 /* top notice */
-.notice{background:var(--warn-bg);border-bottom:1px solid var(--warn-line);color:var(--warn-ink);font-size:.875rem}
-.notice .wrap{padding-top:8px;padding-bottom:8px}
+.notice{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--warn-bg);border-top:1px solid var(--warn-line);color:var(--warn-ink);font-size:.875rem;box-shadow:0 -6px 20px rgba(15,23,42,.12)}
+.notice .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+.notice p{margin:0;flex:1}
 .notice a{color:inherit;font-weight:700}
+.notice-x{flex:none;font:inherit;font-weight:700;color:inherit;background:transparent;border:1px solid var(--warn-line);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.notice-x:hover{background:rgba(0,0,0,.06)}
+body.has-notice{padding-bottom:var(--notice-h,96px)}
+@media (max-width:560px){.notice{font-size:.8rem}.notice .wrap{gap:10px}}
 
 /* header */
 header.site{--hd:#1e3a8a;--hd-ink:#ffffff;--hd-muted:#c7d6f5;--hd-hover:rgba(255,255,255,.12);--hd-line:rgba(255,255,255,.22);position:sticky;top:0;z-index:20;background:var(--hd);border-bottom:1px solid var(--hd)}
@@ -221,9 +226,6 @@ footer strong{color:var(--ink)}
 </head>
 <body>
 
-<div class="notice" role="note">
-  <div class="wrap"><strong>Portal informasi independen.</strong> snpmb.com tidak berafiliasi dengan Kemdiktisaintek maupun Panitia SNPMB. Pendaftaran, pengumuman, dan aturan final hanya ada di situs resmi <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a>.</div>
-</div>
 
 <header class="site">
   <div class="wrap">
@@ -726,6 +728,17 @@ footer strong{color:var(--ink)}
   </div>
 </footer>
 
+<div class="notice" id="notice" role="note">
+  <div class="wrap"><p><strong>Portal informasi independen.</strong> snpmb.com tidak berafiliasi dengan Kemdiktisaintek maupun Panitia SNPMB. Pendaftaran, pengumuman, dan aturan final hanya ada di situs resmi <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a>.</p><button type="button" class="notice-x" id="noticeClose" aria-label="Tutup pemberitahuan dan jangan tampilkan lagi">Mengerti ×</button></div>
+</div>
+<script>
+(function(){var n=document.getElementById("notice"),k="snpmbcom-notice-ok",seen=false;
+try{seen=localStorage.getItem(k)==="1"}catch(e){}
+if(seen){n.remove();return}
+document.body.classList.add("has-notice");
+function fit(){document.body.style.setProperty("--notice-h",n.offsetHeight+"px")}fit();addEventListener("resize",fit);
+document.getElementById("noticeClose").addEventListener("click",function(){try{localStorage.setItem(k,"1")}catch(e){}n.remove();document.body.classList.remove("has-notice")});})();
+</script>
 <script>
 (function(){
   // Theme toggle
