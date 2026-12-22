@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Info SNPMB 2027</title>
+<meta name="description" content="Portal informasi independen seputar SNPMB 2027: SNBP, UTBK-SNBT, seleksi mandiri, jadwal resmi 2027, materi UTBK, biaya, KIP Kuliah, checklist dokumen, dan FAQ. Bukan situs resmi — situs resmi ada di snpmb.id.">
+<link rel="canonical" href="https://snpmb.com/">
+<!-- Alamat counter pengunjung (counter.php di hosting PHP). Kosongkan untuk menyembunyikan counter. -->
+<meta name="counter-url" content="https://api.snpmb.com/counter.php">
+<meta property="og:title" content="Portal Info SNPMB 2027 — panduan lengkap masuk PTN">
+<meta property="og:description" content="Ringkasan SNBP, UTBK-SNBT, dan jalur mandiri dalam bahasa yang mudah dipahami. Portal independen, bukan situs resmi.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e3f2ff; --surface:#eef7ff; --surface-2:#d6eafc; --ink:#16181d; --muted:#5b606b;
+  --line:#a9cbec; --brand:#1d4ed8; --brand-ink:#ffffff; --brand-soft:#dfe8fd;
+  --accent:#c2410c; --accent-soft:#fde9dc; --warn-bg:#fff6d6; --warn-line:#e8c95a; --warn-ink:#5c4708;
+  --radius:14px; --shadow:0 1px 2px rgba(29,78,216,.08),0 8px 24px rgba(29,78,216,.12);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1218; --surface:#171b23; --surface-2:#1f2530; --ink:#ecebe6; --muted:#a3a7ad;
+    --line:#2b3240; --brand:#6aa8ff; --brand-ink:#08162e; --brand-soft:#172843;
+    --accent:#fb8a4f; --accent-soft:#3a2216; --warn-bg:#2d2610; --warn-line:#6b5a1d; --warn-ink:#f1dd96;
+    --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1218; --surface:#171b23; --surface-2:#1f2530; --ink:#ecebe6; --muted:#a3a7ad;
+  --line:#2b3240; --brand:#6aa8ff; --brand-ink:#08162e; --brand-soft:#172843;
+  --accent:#fb8a4f; --accent-soft:#3a2216; --warn-bg:#2d2610; --warn-line:#6b5a1d; --warn-ink:#f1dd96;
+  --shadow:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-underline-offset:3px}
+h1,h2,h3{line-height:1.2;letter-spacing:-.01em;margin:0 0 .5em}
+h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0 0 1em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.muted{color:var(--muted)}
+.small{font-size:.875rem}
+
+/* top notice */
+.notice{background:var(--warn-bg);border-bottom:1px solid var(--warn-line);color:var(--warn-ink);font-size:.875rem}
+.notice .wrap{padding-top:8px;padding-bottom:8px}
+.notice a{color:inherit;font-weight:700}
+
+/* header */
+header.site{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:var(--brand);display:grid;place-items:center;color:var(--brand-ink)}
+.logo small{font-weight:600;color:var(--muted);font-size:.75rem;margin-left:2px}
+nav.main{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.9rem;padding:6px 10px;border-radius:8px;white-space:nowrap}
+nav.main a:hover{color:var(--ink);background:var(--surface-2)}
+.theme-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;width:36px;height:36px;display:grid;place-items:center;cursor:pointer;flex:none}
+@media (max-width:820px){nav.main{display:none}.theme-btn{margin-left:auto}}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(2rem,5.5vw,3.4rem);font-weight:800;max-width:16ch}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:1px solid transparent;font-size:.95rem}
+.btn.primary{background:var(--brand);color:var(--brand-ink)}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:var(--surface)}
+.btn:hover{filter:brightness(1.05)}
+
+.countdown{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cd{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.cd .label{font-size:.8rem;color:var(--muted);font-weight:600}
+.cd .val{font-size:1.9rem;font-weight:800;font-variant-numeric:tabular-nums;margin:2px 0}
+.cd .sub{font-size:.8rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;padding:2px 7px;border-radius:6px;vertical-align:middle}
+.tag.est{background:var(--accent-soft);color:var(--accent)}
+.tag.ok{background:var(--brand-soft);color:var(--brand)}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+.section-head{max-width:70ch;margin-bottom:28px}
+.section-head p{color:var(--muted)}
+
+/* cards */
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.card .kicker{font-size:.8rem;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.05em}
+.card ul{padding-left:1.1em;margin:.5em 0 0}
+.card li{margin:.3em 0}
+.card.path h3{font-size:1.35rem;margin-top:4px}
+.pill-row{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.pill{font-size:.78rem;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 22px 40px}
+.timeline li::before{content:"";position:absolute;left:4px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--surface);border:3px solid var(--brand)}
+.timeline li.done::before{background:var(--brand)}
+.timeline .when{font-weight:700;font-size:.9rem;color:var(--brand)}
+.timeline .what{font-weight:700}
+.timeline .note{color:var(--muted);font-size:.9rem}
+.tabs{display:flex;gap:6px;margin-bottom:20px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:8px 14px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.group td{background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.85rem}
+tfoot td{font-weight:800}
+
+/* callout */
+.callout{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:0 10px 10px 0;margin:20px 0;font-size:.95rem}
+.callout.info{border-color:var(--brand);background:var(--brand-soft)}
+
+/* checklist */
+.check{list-style:none;padding:0;margin:0}
+.check li{border-bottom:1px solid var(--line)}
+.check li:last-child{border-bottom:0}
+.check label{display:flex;gap:12px;padding:12px 2px;cursor:pointer;align-items:flex-start}
+.check input{width:20px;height:20px;accent-color:var(--brand);flex:none;margin-top:2px}
+.check input:checked + span{color:var(--muted);text-decoration:line-through}
+.progress{height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.progress > div{height:100%;background:var(--brand);width:0;transition:width .3s}
+
+/* FAQ */
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--brand);flex:none}
+details[open] summary::after{content:"–"}
+details .ans{padding:0 0 16px;color:var(--muted)}
+.faq-search{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin-bottom:16px}
+
+/* links */
+.link-card{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.link-card:hover{border-color:var(--brand)}
+.link-card .arrow{color:var(--brand);font-weight:800}
+
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.9rem}
+footer strong{color:var(--ink)}
+.visitors{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.vstat{display:flex;align-items:baseline;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+.vnum{font-size:1.4rem;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
+.vlabel{font-size:.85rem}
+</style>
+</head>
+<body>
+
+<div class="notice" role="note">
+  <div class="wrap"><strong>Portal informasi independen.</strong> snpmb.com tidak berafiliasi dengan Kemdiktisaintek maupun Panitia SNPMB. Pendaftaran, pengumuman, dan aturan final hanya ada di situs resmi <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a>.</div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Beranda snpmb.com">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+      </span>
+      snpmb.com <small>Portal Info</small>
+    </a>
+    <nav class="main" aria-label="Navigasi utama">
+      <a href="#jalur">Jalur</a>
+      <a href="#jadwal">Jadwal</a>
+      <a href="#utbk">Materi UTBK</a>
+      <a href="#biaya">Biaya &amp; KIP-K</a>
+      <a href="#persiapan">Checklist</a>
+      <a href="#faq">FAQ</a>
+      <a href="#resmi">Link Resmi</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Ganti tema terang/gelap" title="Ganti tema">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">SNPMB 2027 · Diperbarui 22 Desember 2026</span>
+      <h1>Semua yang perlu kamu tahu untuk masuk PTN.</h1>
+      <p class="lead">Ringkasan jalur SNBP, UTBK-SNBT, dan seleksi mandiri — lengkap dengan jadwal resmi 2027, materi tes, biaya, checklist dokumen, dan jawaban atas pertanyaan yang paling sering ditanyakan.</p>
+      <div class="cta">
+        <a class="btn primary" href="#jalur">Kenali 3 jalur masuk</a>
+        <a class="btn ghost" href="https://snpmb.id" target="_blank" rel="noopener">Buka situs resmi snpmb.id ↗</a>
+      </div>
+
+      <div class="countdown" aria-live="polite">
+        <div class="cd">
+          <div class="label">Menuju pendaftaran SNBP 2027 <span class="tag ok">resmi</span></div>
+          <div class="val" data-target="2027-02-02T15:00:00+07:00">–</div>
+          <div class="sub">2–16 Februari 2027, pukul 15.00 WIB</div>
+        </div>
+        <div class="cd">
+          <div class="label">Menuju pendaftaran UTBK-SNBT <span class="tag ok">resmi</span></div>
+          <div class="val" data-target="2027-03-29T15:00:00+07:00">–</div>
+          <div class="sub">29 Maret–5 April 2027, pukul 15.00 WIB</div>
+        </div>
+        <div class="cd">
+          <div class="label">Menuju pelaksanaan UTBK <span class="tag ok">resmi</span></div>
+          <div class="val" data-target="2027-04-20T00:00:00+07:00">–</div>
+          <div class="sub">20–29 April 2027</div>
+        </div>
+      </div>
+      <p class="small muted" style="margin-top:12px">Hitung mundur memakai jadwal resmi SNPMB 2027 dari snpmb.id.</p>
+    </div>
+  </div>
+
+  <!-- JALUR -->
+  <section id="jalur">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Tiga jalur masuk PTN</h2>
+        <p>SNPMB (Seleksi Nasional Penerimaan Mahasiswa Baru) mengelola dua jalur nasional: SNBP dan SNBT. Setelah itu, tiap PTN membuka seleksi mandiri masing-masing.</p>
+      </div>
+      <div class="grid g3">
+        <article class="card path">
+          <div class="kicker">Jalur 1</div>
+          <h3>SNBP</h3>
+          <p class="muted"><strong>Seleksi Nasional Berdasarkan Prestasi</strong> — dulu dikenal sebagai “jalur undangan”.</p>
+          <div class="pill-row"><span class="pill">Tanpa tes tulis</span><span class="pill">Gratis</span><span class="pill">Siswa kelas 12</span></div>
+          <ul>
+            <li>Penilaian dari nilai rapor (dengan nilai TKA sebagai validator), prestasi, dan/atau portofolio.</li>
+            <li>Hanya untuk siswa <em>eligible</em> yang masuk kuota sekolah.</li>
+            <li>Sekolah wajib mengisi PDSS (Pangkalan Data Sekolah dan Siswa).</li>
+            <li>Wajib punya nilai <strong>TKA</strong> (Tes Kemampuan Akademik).</li>
+            <li>Lolos SNBP = <strong>tidak boleh</strong> ikut SNBT tahun yang sama.</li>
+          </ul>
+        </article>
+        <article class="card path">
+          <div class="kicker">Jalur 2</div>
+          <h3>UTBK-SNBT</h3>
+          <p class="muted"><strong>Seleksi Nasional Berdasarkan Tes</strong> — pakai skor Ujian Tulis Berbasis Komputer.</p>
+          <div class="pill-row"><span class="pill">Tes komputer</span><span class="pill">Rp200.000 (2026)</span><span class="pill">Lulusan ≤3 tahun</span></div>
+          <ul>
+            <li>Terbuka untuk siswa kelas 12 dan lulusan tiga tahun terakhir, termasuk Paket C.</li>
+            <li>Materi: Tes Potensi Skolastik + Tes Literasi (lihat <a href="#utbk">rincian</a>).</li>
+            <li>UTBK hanya bisa diikuti <strong>sekali</strong> per tahun.</li>
+            <li>Skor UTBK juga dipakai banyak PTN untuk seleksi mandiri.</li>
+          </ul>
+        </article>
+        <article class="card path">
+          <div class="kicker">Jalur 3</div>
+          <h3>Seleksi Mandiri</h3>
+          <p class="muted">Diselenggarakan langsung oleh tiap PTN, di luar sistem SNPMB.</p>
+          <div class="pill-row"><span class="pill">Aturan tiap PTN</span><span class="pill">Mei–Juli</span></div>
+          <ul>
+            <li>Bisa memakai skor UTBK, tes mandiri sendiri, rapor, atau prestasi.</li>
+            <li>Biaya pendaftaran dan UKT/IPI ditentukan masing-masing kampus.</li>
+            <li>Pantau situs penerimaan mahasiswa baru tiap PTN yang kamu incar.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="callout info"><strong>Alur singkatnya:</strong> buat akun SNPMB → (jika eligible) daftar SNBP → kalau belum lolos, daftar UTBK-SNBT → kalau masih belum, lanjut ke seleksi mandiri PTN. Satu akun SNPMB dipakai untuk SNBP dan SNBT.</div>
+    </div>
+  </section>
+
+  <!-- JADWAL -->
+  <section id="jadwal">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Jadwal SNPMB</h2>
+        <p>Jadwal resmi SNPMB 2027 sudah dirilis panitia. Seluruh kegiatan pada tanggal yang ditentukan dimulai dan diakhiri pukul <strong>15.00 WIB</strong>. Tahapan yang sudah lewat ditandai otomatis.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Pilih jadwal">
+        <button role="tab" aria-selected="true" aria-controls="tl-snbp" id="tab-snbp">SNBP 2027</button>
+        <button role="tab" aria-selected="false" aria-controls="tl-snbt" id="tab-snbt">UTBK-SNBT 2027</button>
+        <button role="tab" aria-selected="false" aria-controls="tl-2026" id="tab-2026">Arsip 2026</button>
+      </div>
+
+      <div class="grid g2">
+        <div class="card" id="tl-snbp" role="tabpanel" aria-labelledby="tab-snbp">
+          <ul class="timeline">
+            <li data-end="2026-12-29"><div class="when">29 Desember 2026</div><div class="what">Pengumuman kuota sekolah</div></li>
+            <li data-end="2027-01-15"><div class="when">29 Des 2026 – 15 Jan 2027</div><div class="what">Masa sanggah kuota sekolah</div></li>
+            <li data-end="2027-01-22"><div class="when">4 – 22 Januari 2027</div><div class="what">Registrasi akun SNPMB sekolah</div></li>
+            <li data-end="2027-02-01"><div class="when">4 Januari – 1 Februari 2027</div><div class="what">Pengisian PDSS oleh sekolah</div></li>
+            <li data-end="2027-02-16"><div class="when">13 Januari – 16 Februari 2027</div><div class="what">Registrasi akun SNPMB siswa</div></li>
+            <li data-end="2027-02-16"><div class="when">2 – 16 Februari 2027</div><div class="what">Pendaftaran SNBP</div><div class="note">Batas akhir pukul 15.00 WIB.</div></li>
+            <li data-end="2027-04-30"><div class="when">2 Februari – 30 April 2027</div><div class="what">Unduh kartu peserta SNBP</div></li>
+            <li data-end="2027-03-30"><div class="when">30 Maret 2027</div><div class="what">Pengumuman hasil SNBP</div></li>
+          </ul>
+        </div>
+        <div class="card" id="tl-snbt" role="tabpanel" aria-labelledby="tab-snbt" hidden>
+          <ul class="timeline">
+            <li data-end="2027-04-05"><div class="when">13 Januari – 5 April 2027</div><div class="what">Registrasi akun SNPMB siswa</div></li>
+            <li data-end="2027-04-05"><div class="when">29 Maret – 5 April 2027</div><div class="what">Pendaftaran UTBK-SNBT</div><div class="note">Batas akhir pukul 15.00 WIB.</div></li>
+            <li data-end="2027-04-06"><div class="when">29 Maret – 6 April 2027</div><div class="what">Pembayaran biaya UTBK</div></li>
+            <li data-end="2027-04-14"><div class="when">11 – 14 April 2027</div><div class="what">Unduh kartu peserta UTBK-SNBT</div></li>
+            <li data-end="2027-04-29"><div class="when">20 – 29 April 2027</div><div class="what">Pelaksanaan UTBK</div></li>
+            <li data-end="2027-05-11"><div class="when">7 – 11 Mei 2027</div><div class="what">Sanggah keikutsertaan UTBK</div></li>
+            <li data-end="2027-06-01"><div class="when">1 Juni 2027</div><div class="what">Pengumuman hasil SNBT</div></li>
+            <li data-end="2027-07-23"><div class="when">1 Juni – 23 Juli 2027</div><div class="what">Unduh sertifikat UTBK</div></li>
+          </ul>
+          <p class="small muted" style="margin:4px 0 0">Jadwal verifikasi dokumen dan daftar ulang ada di laman masing-masing PTN tujuan.</p>
+        </div>
+        <div class="card" id="tl-2026" role="tabpanel" aria-labelledby="tab-2026" hidden>
+          <ul class="timeline">
+            <li class="done"><div class="when">3–6 November 2025</div><div class="what">TKA SMA/sederajat</div></li>
+            <li class="done"><div class="when">29 Des 2025 – 15 Jan 2026</div><div class="what">Pengumuman &amp; masa sanggah kuota sekolah</div></li>
+            <li class="done"><div class="when">12 Januari – 18 Februari 2026</div><div class="what">Registrasi akun SNPMB siswa</div></li>
+            <li class="done"><div class="when">3 – 18 Februari 2026</div><div class="what">Pendaftaran SNBP</div><div class="note">Panitia menegaskan tidak ada perpanjangan.</div></li>
+            <li class="done"><div class="when">31 Maret 2026</div><div class="what">Pengumuman SNBP</div></li>
+            <li class="done"><div class="when">25 Maret – 7 April 2026</div><div class="what">Pendaftaran UTBK-SNBT</div></li>
+            <li class="done"><div class="when">21 – 30 April 2026</div><div class="what">Pelaksanaan UTBK</div></li>
+            <li class="done"><div class="when">25 Mei 2026</div><div class="what">Pengumuman SNBT</div></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tips membaca jadwal</h3>
+          <ul>
+            <li><strong>Tidak ada perpanjangan.</strong> Pada 2026 panitia menegaskan batas pendaftaran SNBP tidak diperpanjang — jangan daftar di hari terakhir.</li>
+            <li><strong>Registrasi akun duluan.</strong> Akun SNPMB perlu diverifikasi (NISN, NPSN, email aktif) sebelum bisa mendaftar.</li>
+            <li><strong>Pukul 15.00 WIB.</strong> Setiap tahapan dibuka dan ditutup pukul 15.00 WIB — artinya 16.00 WITA dan 17.00 WIT. Hari terakhir pendaftaran tidak berlaku sampai tengah malam.</li>
+            <li><strong>Jangan lupa bayar.</strong> Pembayaran UTBK ditutup 6 April 2027, sehari setelah pendaftaran ditutup. Pendaftaran tanpa pembayaran tidak diproses.</li>
+            <li><strong>Cek ulang di sumber resmi.</strong> Jika ada perubahan jadwal, yang berlaku adalah pengumuman di snpmb.id.</li>
+          </ul>
+          <a class="btn ghost" style="margin-top:12px" href="https://snpmb.id" target="_blank" rel="noopener">Cek jadwal resmi ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UTBK -->
+  <section id="utbk">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Materi &amp; struktur UTBK</h2>
+        <p>Format UTBK-SNBT 2026 (sama seperti beberapa tahun sebelumnya). UTBK tidak menguji hafalan mata pelajaran, melainkan kemampuan bernalar dan literasi.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Subtes</th><th>Yang diuji</th><th>Soal</th><th>Waktu</th></tr></thead>
+          <tbody>
+            <tr class="group"><td colspan="4">Tes Potensi Skolastik (TPS)</td></tr>
+            <tr><td><strong>Penalaran Umum</strong></td><td>Penalaran induktif, deduktif, dan kuantitatif</td><td class="num">30</td><td class="num">30 menit</td></tr>
+            <tr><td><strong>Pengetahuan &amp; Pemahaman Umum</strong></td><td>Pemahaman bahasa, makna kata, hubungan antarparagraf</td><td class="num">20</td><td class="num">15 menit</td></tr>
+            <tr><td><strong>Pemahaman Bacaan &amp; Menulis</strong></td><td>Ejaan, kalimat efektif, struktur dan kepaduan teks</td><td class="num">20</td><td class="num">25 menit</td></tr>
+            <tr><td><strong>Pengetahuan Kuantitatif</strong></td><td>Konsep dasar matematika, aljabar, geometri, statistik</td><td class="num">20</td><td class="num">20 menit</td></tr>
+            <tr class="group"><td colspan="4">Tes Literasi</td></tr>
+            <tr><td><strong>Literasi Bahasa Indonesia</strong></td><td>Memahami, menganalisis, dan mengevaluasi teks</td><td class="num">30</td><td class="num">±42,5 menit</td></tr>
+            <tr><td><strong>Literasi Bahasa Inggris</strong></td><td>Pemahaman bacaan berbahasa Inggris</td><td class="num">20</td><td class="num">20 menit</td></tr>
+            <tr><td><strong>Penalaran Matematika</strong></td><td>Matematika dalam konteks masalah sehari-hari</td><td class="num">20</td><td class="num">±42,5 menit</td></tr>
+          </tbody>
+          <tfoot><tr><td>Total</td><td></td><td class="num">160</td><td class="num">±195 menit</td></tr></tfoot>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:10px">Durasi beberapa subtes sedikit berbeda antar-sumber; angka final mengikuti pengumuman panitia untuk tahun berjalan.</p>
+
+      <div class="grid g3" style="margin-top:24px">
+        <div class="card"><h3>Mulai dari diagnosis</h3><p class="muted">Kerjakan satu try out lengkap sekarang untuk tahu subtes terlemah. Fokuskan 60% waktu belajar di sana.</p></div>
+        <div class="card"><h3>Latih kecepatan</h3><p class="muted">Rata-rata kamu punya sekitar 1 menit per soal. Biasakan latihan dengan timer per subtes, bukan per soal.</p></div>
+        <div class="card"><h3>Baca setiap hari</h3><p class="muted">Literasi menyumbang porsi besar. Biasakan membaca artikel opini dan teks ilmiah populer, termasuk dalam bahasa Inggris.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIAYA -->
+  <section id="biaya">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Biaya &amp; KIP Kuliah</h2>
+        <p>Berapa yang perlu disiapkan, dan bantuan apa yang tersedia.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card"><div class="kicker">SNBP</div><h3 style="font-size:1.8rem;margin:.2em 0">Gratis</h3><p class="muted">Tidak ada biaya pendaftaran.</p></div>
+        <div class="card"><div class="kicker">UTBK-SNBT 2026</div><h3 style="font-size:1.8rem;margin:.2em 0">Rp200.000</h3><p class="muted">Tidak dapat dikembalikan dengan alasan apa pun. Pemegang/pendaftar KIP Kuliah dibebaskan.</p></div>
+        <div class="card"><div class="kicker">Mandiri</div><h3 style="font-size:1.8rem;margin:.2em 0">Beragam</h3><p class="muted">Ditentukan masing-masing PTN, begitu juga UKT dan IPI (uang pangkal).</p></div>
+      </div>
+      <div class="callout info">
+        <strong>KIP Kuliah</strong> membebaskan biaya pendaftaran UTBK-SNBT dan memberi bantuan biaya pendidikan bagi mahasiswa dari keluarga kurang mampu yang lolos seleksi. Daftar KIP Kuliah lebih dulu di <a href="https://kip-kuliah.kemdikbud.go.id" target="_blank" rel="noopener">situs resmi KIP Kuliah</a>, lalu hubungkan nomor pendaftarannya saat mendaftar SNPMB.
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSIAPAN -->
+  <section id="persiapan">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Checklist persiapan</h2>
+        <p>Centang yang sudah siap. Progres tersimpan di browser ini saja.</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>Data &amp; dokumen</h3>
+          <div class="progress" aria-hidden="true"><div id="bar-docs"></div></div>
+          <p class="small muted" id="count-docs">0 dari 0 siap</p>
+          <ul class="check" data-group="docs">
+            <li><label><input type="checkbox" data-id="nisn"><span>NISN aktif dan valid (cek di situs NISN Kemendikdasmen)</span></label></li>
+            <li><label><input type="checkbox" data-id="npsn"><span>NPSN sekolah</span></label></li>
+            <li><label><input type="checkbox" data-id="nik"><span>NIK &amp; nomor Kartu Keluarga, nama sesuai dokumen</span></label></li>
+            <li><label><input type="checkbox" data-id="email"><span>Email pribadi aktif (bukan milik orang lain)</span></label></li>
+            <li><label><input type="checkbox" data-id="foto"><span>Pasfoto terbaru sesuai ketentuan</span></label></li>
+            <li><label><input type="checkbox" data-id="tka"><span>Nilai/sertifikat TKA (wajib untuk SNBP)</span></label></li>
+            <li><label><input type="checkbox" data-id="rapor"><span>Rapor semester 1–5 sudah diisi sekolah di PDSS</span></label></li>
+            <li><label><input type="checkbox" data-id="porto"><span>Portofolio (khusus prodi seni &amp; olahraga)</span></label></li>
+            <li><label><input type="checkbox" data-id="kip"><span>Nomor pendaftaran KIP Kuliah (jika mendaftar)</span></label></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Strategi &amp; pilihan prodi</h3>
+          <div class="progress" aria-hidden="true"><div id="bar-strat"></div></div>
+          <p class="small muted" id="count-strat">0 dari 0 siap</p>
+          <ul class="check" data-group="strat">
+            <li><label><input type="checkbox" data-id="minat"><span>Tahu minat &amp; rencana karier yang ingin dikejar</span></label></li>
+            <li><label><input type="checkbox" data-id="dayatampung"><span>Cek daya tampung &amp; jumlah peminat prodi tahun lalu</span></label></li>
+            <li><label><input type="checkbox" data-id="aman"><span>Punya pilihan “ambisius” dan pilihan “aman”</span></label></li>
+            <li><label><input type="checkbox" data-id="provinsi"><span>Paham aturan pilihan PTN di provinsi sekolah (SNBP)</span></label></li>
+            <li><label><input type="checkbox" data-id="ukt"><span>Cek kisaran UKT/IPI prodi pilihan</span></label></li>
+            <li><label><input type="checkbox" data-id="tryout"><span>Ikut minimal satu try out UTBK lengkap</span></label></li>
+            <li><label><input type="checkbox" data-id="ortu"><span>Diskusi pilihan dengan orang tua &amp; guru BK</span></label></li>
+            <li><label><input type="checkbox" data-id="mandiri"><span>Catat jadwal seleksi mandiri PTN incaran sebagai cadangan</span></label></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Pertanyaan yang sering diajukan</h2>
+        <p>Jawaban mengacu pada ketentuan SNPMB 2026. Aturan 2027 bisa berubah.</p>
+      </div>
+      <input class="faq-search" id="faqSearch" type="search" placeholder="Cari pertanyaan, misalnya “gap year” atau “KIP”…" aria-label="Cari di FAQ">
+      <div id="faqList">
+        <details><summary>Apa bedanya snpmb.com dengan snpmb.id?</summary><div class="ans">snpmb.id adalah situs resmi panitia SNPMB di bawah kementerian. Semua pendaftaran, pengumuman, dan unduh kartu peserta dilakukan di sana. snpmb.com adalah portal informasi independen yang merangkum dan menjelaskan informasi tersebut. Kami tidak menerima pendaftaran dan tidak pernah meminta kata sandi akun SNPMB-mu.</div></details>
+        <details><summary>Bagaimana cara tahu saya eligible SNBP?</summary><div class="ans">Status eligible ditentukan sekolah berdasarkan peringkat nilai rapor dan kuota sekolah (yang bergantung pada akreditasi). Kamu bisa melihat status eligible di akun SNPMB siswa setelah sekolah mengisi PDSS. Tanyakan ke guru BK atau operator PDSS sekolah jika belum muncul.</div></details>
+        <details><summary>Apakah TKA wajib?</summary><div class="ans">Untuk SNBP, ya. Sejak SNBP 2026, siswa wajib memiliki nilai TKA, yang dipakai sebagai validator nilai rapor. Tim Penanggung Jawab SNPMB juga menyatakan pendaftar SNBP 2027 wajib mengikuti TKA. Untuk SNBT, yang dipakai adalah skor UTBK.</div></details>
+        <details><summary>Berapa prodi yang bisa dipilih?</summary><div class="ans">Pada ketentuan terbaru, SNBP memperbolehkan hingga 2 pilihan prodi (dengan aturan terkait PTN di provinsi asal sekolah bila memilih dua), sedangkan SNBT memperbolehkan hingga 4 pilihan prodi dengan ketentuan kombinasi program sarjana dan vokasi. Cek detail aturan tahun berjalan di snpmb.id sebelum menyusun pilihan.</div></details>
+        <details><summary>Saya gap year. Masih bisa ikut?</summary><div class="ans">SNBP hanya untuk siswa kelas 12 di tahun berjalan. Lulusan tahun-tahun sebelumnya masih bisa ikut UTBK-SNBT selama lulus dalam tiga tahun terakhir (untuk 2027: lulusan 2025, 2026, dan 2027), termasuk lulusan Paket C dengan ketentuan yang berlaku.</div></details>
+        <details><summary>Kalau lolos SNBP, bisa ikut SNBT juga?</summary><div class="ans">Tidak. Peserta yang lolos SNBP tidak dapat mendaftar SNBT pada tahun yang sama, baik diambil maupun tidak. Jika kamu lolos SNBP tapi tidak melakukan daftar ulang, ada konsekuensi bagi sekolah dan dirimu di tahun berikutnya. Pertimbangkan pilihan prodi SNBP dengan serius.</div></details>
+        <details><summary>Berapa kali bisa ikut UTBK?</summary><div class="ans">Satu kali dalam satu tahun pelaksanaan. Skor UTBK berlaku untuk SNBT tahun itu dan sering juga dipakai di seleksi mandiri PTN tahun yang sama.</div></details>
+        <details><summary>Apakah biaya UTBK bisa dikembalikan?</summary><div class="ans">Tidak. Pada 2026, biaya Rp200.000 bersifat tidak dapat dikembalikan dengan alasan apa pun. Pendaftar KIP Kuliah yang memenuhi syarat dibebaskan dari biaya ini.</div></details>
+        <details><summary>Bagaimana mengenali penipuan “jalur khusus” atau “joki”?</summary><div class="ans">SNPMB tidak punya jalur berbayar, “orang dalam”, atau calo. Abaikan tawaran yang menjanjikan kelulusan, meminta uang di luar biaya resmi, atau meminta kata sandi akun. Joki UTBK adalah pelanggaran berat yang bisa berujung pembatalan kelulusan dan proses hukum. Laporkan kejadian mencurigakan melalui kanal resmi di snpmb.id.</div></details>
+        <details><summary>Kapan pendaftaran SNBP dan UTBK-SNBT 2027?</summary><div class="ans">Pendaftaran SNBP 2027 dibuka 2–16 Februari 2027 dan hasilnya diumumkan 30 Maret 2027. Pendaftaran UTBK-SNBT dibuka 29 Maret–5 April 2027, UTBK dilaksanakan 20–29 April 2027, dan hasil SNBT diumumkan 1 Juni 2027. Semua tahapan dimulai dan diakhiri pukul 15.00 WIB. Lihat <a href="#jadwal">jadwal lengkap</a>.</div></details>
+      </div>
+      <p class="muted small" id="faqEmpty" hidden>Tidak ada pertanyaan yang cocok. Coba kata kunci lain.</p>
+    </div>
+  </section>
+
+  <!-- RESMI -->
+  <section id="resmi">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Tautan resmi</h2>
+        <p>Selalu lakukan pendaftaran dan cek pengumuman hanya di situs-situs berikut.</p>
+      </div>
+      <div class="grid g3">
+        <a class="card link-card" href="https://snpmb.id" target="_blank" rel="noopener"><span><strong>snpmb.id</strong><br><span class="small muted">Informasi resmi, jadwal, aturan</span></span><span class="arrow">↗</span></a>
+        <a class="card link-card" href="https://portal-snpmb.snpmb.id" target="_blank" rel="noopener"><span><strong>Portal SNPMB</strong><br><span class="small muted">Registrasi akun &amp; pendaftaran</span></span><span class="arrow">↗</span></a>
+        <a class="card link-card" href="https://kip-kuliah.kemdikbud.go.id" target="_blank" rel="noopener"><span><strong>KIP Kuliah</strong><br><span class="small muted">Pendaftaran bantuan biaya kuliah</span></span><span class="arrow">↗</span></a>
+      </div>
+      <p class="small muted" style="margin-top:14px">Alamat subdomain resmi bisa berubah dari tahun ke tahun. Jika ragu, buka snpmb.id lalu ikuti tautan dari sana.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>snpmb.com</strong> adalah portal informasi independen dan tidak berafiliasi dengan Kementerian Pendidikan Tinggi, Sains, dan Teknologi, Balai Pengelolaan Pengujian Pendidikan, maupun Panitia SNPMB. Informasi dirangkum dari pengumuman resmi dan pemberitaan media; jika ada perbedaan, yang berlaku adalah informasi di <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a>.</p>
+    <div class="visitors" id="visitors" hidden aria-live="polite">
+      <div class="vstat"><span class="vnum" id="vToday">–</span><span class="vlabel">pengunjung hari ini</span></div>
+      <div class="vstat"><span class="vnum" id="vTotal">–</span><span class="vlabel">total pengunjung</span></div>
+    </div>
+    <p class="small">Terakhir diperbarui: 22 Desember 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Theme toggle
+  var root=document.documentElement, KEY="snpmbcom-theme";
+  try{var t=localStorage.getItem(KEY); if(t) root.setAttribute("data-theme",t);}catch(e){}
+  document.getElementById("themeBtn").addEventListener("click",function(){
+    var cur=root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+    var next=cur==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem(KEY,next);}catch(e){}
+  });
+
+  // Countdown
+  function tick(){
+    document.querySelectorAll(".cd .val[data-target]").forEach(function(el){
+      var diff=new Date(el.dataset.target)-new Date();
+      if(diff<=0){el.textContent="Sudah dibuka";return;}
+      var d=Math.floor(diff/864e5), h=Math.floor(diff%864e5/36e5);
+      el.textContent=d+" hari "+h+" jam";
+    });
+  }
+  tick(); setInterval(tick,60000);
+
+  // Tandai tahapan jadwal yang sudah lewat (berakhir pukul 15.00 WIB)
+  document.querySelectorAll(".timeline li[data-end]").forEach(function(li){
+    if(new Date()>new Date(li.dataset.end+"T15:00:00+07:00")) li.classList.add("done");
+  });
+
+  // Tabs
+  var tabs=document.querySelectorAll('[role="tab"]');
+  tabs.forEach(function(tab){
+    tab.addEventListener("click",function(){
+      tabs.forEach(function(t){
+        var on=t===tab; t.setAttribute("aria-selected",on);
+        document.getElementById(t.getAttribute("aria-controls")).hidden=!on;
+      });
+    });
+  });
+
+  // Checklist
+  var CK="snpmbcom-checklist", state={};
+  try{state=JSON.parse(localStorage.getItem(CK)||"{}")||{};}catch(e){state={};}
+  function update(group){
+    var list=document.querySelector('.check[data-group="'+group+'"]');
+    var boxes=list.querySelectorAll("input"), done=0;
+    boxes.forEach(function(b){if(b.checked)done++;});
+    document.getElementById("bar-"+group).style.width=(done/boxes.length*100)+"%";
+    document.getElementById("count-"+group).textContent=done+" dari "+boxes.length+" siap";
+  }
+  document.querySelectorAll(".check").forEach(function(list){
+    var g=list.dataset.group;
+    list.querySelectorAll("input").forEach(function(b){
+      b.checked=!!state[b.dataset.id];
+      b.addEventListener("change",function(){
+        state[b.dataset.id]=b.checked;
+        try{localStorage.setItem(CK,JSON.stringify(state));}catch(e){}
+        update(g);
+      });
+    });
+    update(g);
+  });
+
+  // Counter pengunjung: memanggil counter.php di hosting PHP (lihat meta counter-url); disembunyikan jika gagal
+  var cm=document.querySelector('meta[name="counter-url"]'), COUNTER_URL=cm?cm.content.trim():"";
+  if(COUNTER_URL && location.protocol.indexOf("http")===0 && window.fetch){
+    var VK="snpmbcom-visit", today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Jakarta"}), counted=false;
+    try{counted=localStorage.getItem(VK)===today;}catch(e){}
+    fetch(COUNTER_URL,{method:counted?"GET":"POST",mode:"cors",credentials:"include",cache:"no-store"})
+      .then(function(r){if(!r.ok)throw 0;return r.json();})
+      .then(function(d){
+        if(typeof d.total!=="number")return;
+        var fmt=new Intl.NumberFormat("id-ID");
+        document.getElementById("vToday").textContent=fmt.format(d.today);
+        document.getElementById("vTotal").textContent=fmt.format(d.total);
+        document.getElementById("visitors").hidden=false;
+        try{localStorage.setItem(VK,today);}catch(e){}
+      }).catch(function(){});
+  }
+
+  // FAQ search
+  var q=document.getElementById("faqSearch"), items=document.querySelectorAll("#faqList details"), empty=document.getElementById("faqEmpty");
+  q.addEventListener("input",function(){
+    var s=q.value.trim().toLowerCase(), shown=0;
+    items.forEach(function(d){
+      var hit=!s||d.textContent.toLowerCase().indexOf(s)>-1;
+      d.hidden=!hit; if(hit)shown++;
+      if(s&&hit)d.open=true;
+    });
+    empty.hidden=shown>0;
+  });
+})();
+</script>
+</body>
+</html>
