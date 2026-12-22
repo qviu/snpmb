@@ -723,8 +723,9 @@ footer strong{color:var(--ink)}
     });
   });
 
-  // Iklan: bisa ditutup, tersembunyi selama sesi browser ini
-  var ad=document.getElementById("adEbuy"), bar=document.getElementById("adBar"), AK="snpmbcom-ad-ebuy";
+  // Iklan: bisa ditutup, muncul lagi setiap halaman dimuat ulang
+  var ad=document.getElementById("adEbuy"), bar=document.getElementById("adBar");
+  try{sessionStorage.removeItem("snpmbcom-ad-ebuy");}catch(e){}
   function setBar(on){
     bar.classList.toggle("show",on); bar.setAttribute("aria-hidden",on?"false":"true");
     bar.querySelectorAll("a,button").forEach(function(el){el.tabIndex=on?0:-1;});
@@ -732,11 +733,8 @@ footer strong{color:var(--ink)}
   function closeAd(){
     ad.hidden=true; bar.hidden=true; setBar(false);
     document.documentElement.style.scrollPaddingTop="";
-    try{sessionStorage.setItem(AK,"x");}catch(e){}
   }
-  var closed=false; try{closed=sessionStorage.getItem(AK)==="x";}catch(e){}
-  if(closed){ ad.hidden=true; bar.hidden=true; }
-  else{
+  {
     ad.querySelector(".ad-close").addEventListener("click",closeAd);
     bar.querySelector(".ad-close").addEventListener("click",closeAd);
     // Tampilkan versi ringkas begitu banner besar keluar dari layar
