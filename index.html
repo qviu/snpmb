@@ -139,6 +139,15 @@ tfoot td{font-weight:800}
 .progress{height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden;margin:10px 0 4px}
 .progress > div{height:100%;background:var(--brand);width:0;transition:width .3s}
 
+/* video */
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:var(--shadow)}
+.video iframe,.video button{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video button{cursor:pointer;padding:0;background:#000 center/cover no-repeat}
+.video button::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.55))}
+.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:var(--brand);display:grid;place-items:center;z-index:1;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.video .hint{position:absolute;left:16px;bottom:12px;color:#fff;font-weight:700;font-size:.9rem;z-index:1}
+.video-meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:12px}
+
 /* FAQ */
 details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -178,6 +187,7 @@ footer strong{color:var(--ink)}
     <nav class="main" aria-label="Navigasi utama">
       <a href="#jalur">Jalur</a>
       <a href="#jadwal">Jadwal</a>
+      <a href="#video">Video</a>
       <a href="#utbk">Materi UTBK</a>
       <a href="#biaya">Biaya &amp; KIP-K</a>
       <a href="#persiapan">Checklist</a>
@@ -336,6 +346,26 @@ footer strong{color:var(--ink)}
           </ul>
           <a class="btn ghost" style="margin-top:12px" href="https://snpmb.id" target="_blank" rel="noopener">Cek jadwal resmi ↗</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Video &amp; siaran</h2>
+        <p>Siaran YouTube seputar seleksi masuk PTN. Video dimuat dari YouTube hanya setelah kamu menekan tombol putar.</p>
+      </div>
+      <div class="video" data-yt="VCSpXFNQo2E">
+        <button type="button" aria-label="Putar video" style="background-image:url('https://i.ytimg.com/vi/VCSpXFNQo2E/hqdefault.jpg')">
+          <span class="play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="hint">Putar di sini</span>
+        </button>
+      </div>
+      <div class="video-meta">
+        <span class="small muted">Konten video milik pembuatnya di YouTube, bukan buatan snpmb.com.</span>
+        <a class="btn ghost" href="https://www.youtube.com/watch?v=VCSpXFNQo2E" target="_blank" rel="noopener">Tonton di YouTube ↗</a>
       </div>
     </div>
   </section>
@@ -565,6 +595,19 @@ footer strong{color:var(--ink)}
         try{localStorage.setItem(VK,today);}catch(e){}
       }).catch(function(){});
   }
+
+  // Video: muat pemutar YouTube hanya saat tombol ditekan
+  document.querySelectorAll(".video[data-yt]").forEach(function(box){
+    var btn=box.querySelector("button");
+    btn.addEventListener("click",function(){
+      var f=document.createElement("iframe");
+      f.src="https://www.youtube-nocookie.com/embed/"+box.dataset.yt+"?autoplay=1&rel=0";
+      f.title="Video YouTube";
+      f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      f.allowFullscreen=true;
+      box.replaceChild(f,btn);
+    });
+  });
 
   // FAQ search
   var q=document.getElementById("faqSearch"), items=document.querySelectorAll("#faqList details"), empty=document.getElementById("faqEmpty");
