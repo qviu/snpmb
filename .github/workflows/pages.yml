@@ -16,11 +16,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  # Job 1: siapkan dan unggah file situs
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Ambil isi repository
         uses: actions/checkout@v4
@@ -33,6 +31,14 @@ jobs:
         with:
           path: .
 
+  # Job 2: terbitkan, dijalankan terpisah setelah unggahan tercatat
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Terbitkan
         id: deployment
         uses: actions/deploy-pages@v4
