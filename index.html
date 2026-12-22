@@ -67,6 +67,12 @@ p{margin:0 0 1em}
 .notice-x{flex:none;font:inherit;font-weight:700;color:inherit;background:transparent;border:1px solid var(--warn-line);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
 .notice-x:hover{background:rgba(0,0,0,.06)}
 body.has-notice{padding-bottom:var(--notice-h,96px)}
+.to-top{position:fixed;right:18px;bottom:18px;z-index:55;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(15,23,42,.25);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s,bottom .2s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{filter:brightness(1.1)}
+.to-top:focus-visible{outline:3px solid var(--warn-line);outline-offset:3px}
+body.has-notice .to-top{bottom:calc(var(--notice-h,96px) + 14px)}
+@media (prefers-reduced-motion:reduce){.to-top{transition:none}}
 @media (max-width:560px){.notice{font-size:.8rem}.notice .wrap{gap:10px}}
 
 /* header */
@@ -728,6 +734,12 @@ footer strong{color:var(--ink)}
   </div>
 </footer>
 
+<button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas" title="Kembali ke atas"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+(function(){var b=document.getElementById("toTop");
+function u(){b.classList.toggle("show",scrollY>600)}u();addEventListener("scroll",u,{passive:true});
+b.addEventListener("click",function(){var r=matchMedia("(prefers-reduced-motion: reduce)").matches;scrollTo({top:0,behavior:r?"auto":"smooth"});var h=document.querySelector("header a");if(h)h.focus({preventScroll:true})});})();
+</script>
 <div class="notice" id="notice" role="note">
   <div class="wrap"><p><strong>Portal informasi independen.</strong> snpmb.com tidak berafiliasi dengan Kemdiktisaintek maupun Panitia SNPMB. Pendaftaran, pengumuman, dan aturan final hanya ada di situs resmi <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a>.</p><button type="button" class="notice-x" id="noticeClose" aria-label="Tutup pemberitahuan dan jangan tampilkan lagi">Mengerti ×</button></div>
 </div>
