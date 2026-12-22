@@ -158,6 +158,20 @@ tfoot td{font-weight:800}
 .ad-cta:hover{filter:brightness(1.07)}
 @media (max-width:560px){.ad{padding-top:26px}.ad-label{left:14px;right:auto}.ad img{width:72px}.ad-bubble{padding:10px 12px;margin-left:12px}.ad-bubble p{font-size:.92rem}}
 
+/* iklan ringkas yang menempel saat di-scroll */
+.ad-bar{position:fixed;left:0;right:0;top:61px;z-index:15;pointer-events:none;transform:translateY(-130%);opacity:0;transition:transform .25s ease,opacity .2s ease}
+.ad-bar.show{transform:none;opacity:1}
+.ad-bar .wrap{padding-top:8px}
+.ad-bar .bar{pointer-events:auto;display:flex;align-items:center;gap:10px;background:var(--ad-soft);border:1px solid var(--ad-line);border-radius:12px;padding:6px 6px 6px 8px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.ad-bar img{width:34px;height:auto;flex:none}
+.ad-bar p{margin:0;flex:1;min-width:0;font-weight:600;font-size:.92rem;color:var(--ink)}
+.ad-bar p strong{color:var(--ad);white-space:nowrap}
+.ad-bar .ad-cta{padding:7px 12px;font-size:.85rem}
+.ad-bar .ad-close{position:static;flex:none}
+.ad-bar .short{display:none}
+@media (max-width:560px){.ad-bar .long{display:none}.ad-bar .short{display:inline}.ad-bar p{font-size:.86rem}.ad-bar .ad-cta{padding:7px 10px}}
+@media (prefers-reduced-motion:reduce){.ad-bar{transition:none}}
+
 /* video */
 .video{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:var(--shadow)}
 .video iframe,.video button{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -220,7 +234,17 @@ footer strong{color:var(--ink)}
 </header>
 
 <main id="top">
-  <!-- IKLAN -->
+  <!-- IKLAN (banner besar + versi ringkas yang menempel saat di-scroll) -->
+  <div class="ad-bar" id="adBar" aria-hidden="true">
+    <div class="wrap">
+      <aside class="bar ad" aria-label="Iklan e-Buy.id">
+        <img src="img/buye.webp" width="200" height="221" alt="">
+        <p><span class="long">Mau beli pulsa &amp; kuota data cepat dan nyaman? <strong>e-Buy.id</strong> saja!</span><span class="short">Pulsa &amp; kuota cepat? <strong>e-Buy.id</strong> saja!</span></p>
+        <a class="ad-cta" href="https://e-buy.id" target="_blank" rel="sponsored noopener" tabindex="-1">Beli ↗</a>
+        <button class="ad-close" type="button" aria-label="Tutup iklan" tabindex="-1">×</button>
+      </aside>
+    </div>
+  </div>
   <div class="wrap ad-wrap" id="adEbuy">
     <aside class="ad" aria-label="Iklan e-Buy.id">
       <span class="ad-label">Iklan</span>
@@ -688,11 +712,29 @@ footer strong{color:var(--ink)}
   });
 
   // Iklan: bisa ditutup, tersembunyi selama sesi browser ini
-  var ad=document.getElementById("adEbuy"), AK="snpmbcom-ad-ebuy";
-  try{ if(sessionStorage.getItem(AK)==="x") ad.hidden=true; }catch(e){}
-  ad.querySelector(".ad-close").addEventListener("click",function(){
-    ad.hidden=true; try{sessionStorage.setItem(AK,"x");}catch(e){}
-  });
+  var ad=document.getElementById("adEbuy"), bar=document.getElementById("adBar"), AK="snpmbcom-ad-ebuy";
+  function setBar(on){
+    bar.classList.toggle("show",on); bar.setAttribute("aria-hidden",on?"false":"true");
+    bar.querySelectorAll("a,button").forEach(function(el){el.tabIndex=on?0:-1;});
+  }
+  function closeAd(){
+    ad.hidden=true; bar.hidden=true; setBar(false);
+    document.documentElement.style.scrollPaddingTop="";
+    try{sessionStorage.setItem(AK,"x");}catch(e){}
+  }
+  var closed=false; try{closed=sessionStorage.getItem(AK)==="x";}catch(e){}
+  if(closed){ ad.hidden=true; bar.hidden=true; }
+  else{
+    ad.querySelector(".ad-close").addEventListener("click",closeAd);
+    bar.querySelector(".ad-close").addEventListener("click",closeAd);
+    // Tampilkan versi ringkas begitu banner besar keluar dari layar
+    if("IntersectionObserver" in window){
+      new IntersectionObserver(function(en){ setBar(!en[0].isIntersecting && en[0].boundingClientRect.top<0); },
+        {rootMargin:"-61px 0px 0px 0px"}).observe(ad);
+    }
+    // Lompatan ke menu (#jadwal, dst.) tidak tertutup iklan ringkas
+    document.documentElement.style.scrollPaddingTop=(61+bar.offsetHeight+12)+"px";
+  }
 
   // FAQ search
   var q=document.getElementById("faqSearch"), items=document.querySelectorAll("#faqList details"), empty=document.getElementById("faqEmpty");
