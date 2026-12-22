@@ -103,6 +103,14 @@ nav.main a:hover{color:var(--hd-ink);background:var(--hd-hover)}
 .btn.primary{background:var(--brand);color:var(--brand-ink)}
 .btn.ghost{border-color:var(--line);color:var(--ink);background:var(--surface)}
 .btn:hover{filter:brightness(1.05)}
+.btn.wa{background:#25d366;color:#05371b;border-color:#1fb457}
+.btn.wa:hover{background:#20bd5a;filter:none}
+.wa-ico{flex:none}
+.wa-box{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:24px;border:1.5px solid #8fdcae;background:#e9fbf0;border-radius:var(--radius);padding:18px 20px}
+.wa-box h3{margin:0 0 4px}.wa-box p{margin:0}.wa-box .wa-txt{flex:1 1 320px}
+.wa-box ul{margin:8px 0 0;padding-left:1.2em;font-size:.875rem;color:var(--muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wa-box{background:#0f2a1b;border-color:#1f5a37}}
+:root[data-theme="dark"] .wa-box{background:#0f2a1b;border-color:#1f5a37}
 
 .countdown{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .cd{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
@@ -294,6 +302,7 @@ footer strong{color:var(--ink)}
       <div class="cta">
         <a class="btn primary" href="#jalur">Kenali 3 jalur masuk</a>
         <a class="btn ghost" href="https://snpmb.id" target="_blank" rel="noopener">Buka situs resmi snpmb.id ↗</a>
+        <a class="btn wa" href="https://chat.whatsapp.com/LfZzJS6LUVRAdNkDhjfDza" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>Gabung Grup WhatsApp</a>
       </div>
 
       <div class="countdown" aria-live="polite">
@@ -828,6 +837,18 @@ footer strong{color:var(--ink)}
         <details><summary>Kapan pendaftaran SNBP dan UTBK-SNBT 2027?</summary><div class="ans">Pendaftaran SNBP 2027 dibuka 2–16 Februari 2027 dan hasilnya diumumkan 30 Maret 2027. Pendaftaran UTBK-SNBT dibuka 29 Maret–5 April 2027, UTBK dilaksanakan 20–29 April 2027, dan hasil SNBT diumumkan 1 Juni 2027. Semua tahapan dimulai dan diakhiri pukul 15.00 WIB. Lihat <a href="#jadwal">jadwal lengkap</a>.</div></details>
       </div>
       <p class="muted small" id="faqEmpty" hidden>Tidak ada pertanyaan yang cocok. Coba kata kunci lain.</p>
+      <div class="wa-box" id="diskusi">
+        <div class="wa-txt">
+          <h3>Masih ada pertanyaan? Diskusikan dengan sesama pejuang PTN</h3>
+          <p class="muted">Gabung grup WhatsApp snpmb.com untuk bertukar info dan saling menyemangati.</p>
+          <ul>
+            <li>Grup ini dikelola snpmb.com, <strong>bukan grup resmi panitia SNPMB</strong>. Info resmi hanya dari snpmb.id.</li>
+            <li>Jangan bagikan NISN, nomor pendaftaran, atau kata sandi akun SNPMB.</li>
+            <li>Waspadai tawaran joki, calo kursi PTN, dan "bocoran soal". Semuanya penipuan.</li>
+          </ul>
+        </div>
+        <a class="btn wa" href="https://chat.whatsapp.com/LfZzJS6LUVRAdNkDhjfDza" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>Gabung Grup WhatsApp</a>
+      </div>
     </div>
   </section>
 
@@ -861,6 +882,7 @@ footer strong{color:var(--ink)}
 
 <footer>
   <div class="wrap">
+    <p style="margin-bottom:16px"><a class="btn wa" href="https://chat.whatsapp.com/LfZzJS6LUVRAdNkDhjfDza" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>Gabung Grup WhatsApp</a></p>
     <p><strong>snpmb.com</strong> adalah portal informasi independen dan tidak berafiliasi dengan Kementerian Pendidikan Tinggi, Sains, dan Teknologi, Balai Pengelolaan Pengujian Pendidikan, maupun Panitia SNPMB. Informasi dirangkum dari pengumuman resmi dan pemberitaan media; jika ada perbedaan, yang berlaku adalah informasi di <a href="https://snpmb.id" target="_blank" rel="noopener">snpmb.id</a>.</p>
     <div class="visitors" id="visitors" hidden aria-live="polite">
       <div class="vstat"><span class="vnum" id="vToday">–</span><span class="vlabel">pengunjung hari ini</span></div>
